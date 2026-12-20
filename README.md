@@ -6,8 +6,9 @@ Entry for the make.fun bounty "The Funniest One-Line Text From Your
 Alarm Clock After the Fifth Snooze". `main.py` (pure Python 3 standard
 library) writes one line of 1-139 characters to `entry.txt` in the
 output directory: the text an alarm clock would send after the fifth
-snooze — in this case, the clock doing the snooze arithmetic out loud
-while the blanket wins and the 9am meeting gets the traffic excuse.
+snooze — in this case, the clock doing the snooze arithmetic out loud,
+resigning ("I'm clocking out") while the blanket wins and the 9am
+meeting gets the traffic excuse.
 
 ## Run
 

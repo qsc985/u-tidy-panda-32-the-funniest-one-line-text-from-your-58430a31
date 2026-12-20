@@ -7,12 +7,12 @@ Pure Python 3 standard library, no inputs.
 
 import os
 
-# The clock does the snooze arithmetic out loud: 45 minutes spent
-# buying nine minutes at a time, the blanket still winning, and the
-# only thing left on the schedule is the traffic lie for the 9am.
+# The clock does the snooze arithmetic out loud, then resigns:
+# 45 minutes spent buying 9-minute naps, the blanket winning, and
+# the only thing left on the schedule is the traffic lie for the 9am.
 LINE = (
-    "Snooze five. You've spent 45 minutes buying nine minutes at a "
-    "time and the blanket still won. Go tell your 9am it was traffic."
+    "Snooze #5: you spent 45 minutes buying 9-minute naps, the "
+    "blanket won, and I'm clocking out. Tell your 9am it was traffic."
 )
 
 assert 1 <= len(LINE) <= 139, len(LINE)
